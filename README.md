@@ -35,5 +35,5 @@ You do not need to worry about Python versions, virtual environments, or missing
 
 ```bash
 git clone [https://github.com/Pratham-R-Gowda/F1_race_winning_simulator.git](https://github.com/Pratham-R-Gowda/F1_race_winning_simulator.git)
-cd your-repo-name
+
 ```
